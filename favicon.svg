@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="32" fill="#2a8055"/>
+
+  <!-- stylised F with diagonal cut top -->
+  <path d="M58,55 H128 L110,75 H78 V92 H112 V108 H78 V148 H58 Z" fill="#ffffff"/>
+
+  <!-- ascending bar chart -->
+  <rect x="120" y="118" width="9" height="30" fill="#ffffff"/>
+  <rect x="133" y="105" width="9" height="43" fill="#ffffff"/>
+  <rect x="146" y="92"  width="9" height="56" fill="#ffffff"/>
+</svg>

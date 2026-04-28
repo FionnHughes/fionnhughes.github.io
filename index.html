@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fionn Hughes - Dublin CS student building public-data tools, scrapers, and small backend systems.">
+  <meta name="author" content="Fionn Hughes">
+  <meta property="og:title" content="Fionn Hughes">
+  <meta property="og:description" content="I scrape annoying Irish government data and put it on Kaggle for free.">
+  <meta property="og:type" content="website">
+  <title>Fionn Hughes</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <a href="/" class="brand" aria-label="Home">
+        <svg class="brand-mark" viewBox="0 0 200 200" aria-hidden="true">
+          <rect width="200" height="200" rx="32" fill="#2a8055"/>
+          <path d="M58,55 H128 L110,75 H78 V92 H112 V108 H78 V148 H58 Z" fill="#ffffff"/>
+          <rect x="120" y="118" width="9" height="30" fill="#ffffff"/>
+          <rect x="133" y="105" width="9" height="43" fill="#ffffff"/>
+          <rect x="146" y="92"  width="9" height="56" fill="#ffffff"/>
+        </svg>
+        <span class="brand-text">fionn hughes</span>
+      </a>
+      <ul class="social" aria-label="Social links">
+        <li>
+          <a href="https://github.com/FionnHughes" aria-label="GitHub" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/fionn-hughes-aba23835a/" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.063 2.063 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:fionn.hughes1@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <p class="eyebrow">CS student / Dublin</p>
+      <h1 class="name">Fionn <span class="accent">Hughes</span></h1>
+      <p class="tagline">I build small things that make public data easier to get at, plus the odd backend tool when something I want doesn't exist yet.</p>
+      <p class="lede">Three datasets up so far, scraped, cleaned, and pushed to Kaggle on a cron. More projects in the works, including a backend monitoring tool and a couple of side experiments.</p>
+    </section>
+
+    <section class="datasets" id="datasets">
+      <div class="section-head">
+        <h2>Datasets</h2>
+        <p>Public Irish and EU government data, cleaned and auto-published to Kaggle and Hugging Face.</p>
+      </div>
+      <div class="grid">
+
+        <article class="card">
+          <div class="number">01</div>
+          <h3>Irish Property Price Register</h3>
+          <p>Every residential property sale in Ireland since 2010, cleaned from the PSRA's awkward annual CSVs into one flat file.</p>
+          <dl class="stats">
+            <div><dt>Rows</dt><dd>778k</dd></div>
+            <div><dt>Updated</dt><dd>Monthly</dd></div>
+          </dl>
+          <p class="reception">Reddit reception: 24k views and 22 upvotes on r/irishpersonalfinance.</p>
+          <ul class="links">
+            <li><a href="https://www.kaggle.com/datasets/fionnhughes/property-price-register" target="_blank" rel="noopener">Kaggle <span aria-hidden="true">&#8599;</span></a></li>
+            <li><a href="https://huggingface.co/datasets/FionnHughes/irish-property-price-register" target="_blank" rel="noopener">Hugging Face <span aria-hidden="true">&#8599;</span></a></li>
+            <li><a href="https://www.kaggle.com/code/fionnhughes/irish-property-price-analysis" target="_blank" rel="noopener">Notebook <span aria-hidden="true">&#8599;</span></a></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="number">02</div>
+          <h3>EU Weekly Oil Bulletin</h3>
+          <p>Weekly pump prices for petrol, diesel, heating oil and LPG across the EU since 2005. Pulled from the European Commission's bulletin XLSX every Wednesday.</p>
+          <dl class="stats">
+            <div><dt>Rows</dt><dd>106k</dd></div>
+            <div><dt>Updated</dt><dd>Weekly</dd></div>
+          </dl>
+          <p class="reception">Reddit reception: 105k aggregate views across r/irishpersonalfinance and r/Ireland, 273 upvotes total.</p>
+          <ul class="links">
+            <li><a href="https://www.kaggle.com/datasets/fionnhughes/eu-oil-bulletin" target="_blank" rel="noopener">Kaggle <span aria-hidden="true">&#8599;</span></a></li>
+            <li><a href="https://huggingface.co/datasets/FionnHughes/eu-weekly-oil-bulletin" target="_blank" rel="noopener">Hugging Face <span aria-hidden="true">&#8599;</span></a></li>
+            <li><a href="https://www.kaggle.com/code/fionnhughes/eu-weekly-oil-bulletin" target="_blank" rel="noopener">Notebook <span aria-hidden="true">&#8599;</span></a></li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="number">03</div>
+          <h3>Irish Building Energy Ratings</h3>
+          <p>Every BER cert ever issued in Ireland. 1.4 million dwellings with 211 fields each. Captures the legacy 15-point scale right before the new flat A-G plus A0 system kicks in on 24 May 2026.</p>
+          <dl class="stats">
+            <div><dt>Rows</dt><dd>1.4M</dd></div>
+            <div><dt>Updated</dt><dd>Monthly</dd></div>
+          </dl>
+          <p class="reception">Just launched. Numbers building.</p>
+          <ul class="links">
+            <li><a href="https://www.kaggle.com/datasets/fionnhughes/irish-building-energy-ratings" target="_blank" rel="noopener">Kaggle <span aria-hidden="true">&#8599;</span></a></li>
+            <li><a href="https://huggingface.co/datasets/FionnHughes/irish-building-energy-ratings" target="_blank" rel="noopener">Hugging Face <span aria-hidden="true">&#8599;</span></a></li>
+            <li><a href="https://www.kaggle.com/code/fionnhughes/irish-building-energy-ratings-analysis" target="_blank" rel="noopener">Notebook <span aria-hidden="true">&#8599;</span></a></li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="software" id="software">
+      <div class="section-head">
+        <h2>Software</h2>
+        <p>Backend tools and small services. The list will grow as I ship them.</p>
+      </div>
+      <div class="grid">
+
+        <article class="card upcoming">
+          <div class="number">01</div>
+          <span class="status">In development</span>
+          <h3>PulseDB</h3>
+          <p>Self-hosted system monitor. Collects CPU, memory, disk, and network metrics, stores them in a custom binary time-series format, and serves them via REST and WebSocket to a native desktop GUI.</p>
+          <p class="reception">Half-built so far. Repo is public if you want to follow along.</p>
+          <ul class="links">
+            <li><a href="https://github.com/FionnHughes/PulseDB" target="_blank" rel="noopener">GitHub <span aria-hidden="true">&#8599;</span></a></li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="section-head">
+        <h2>About</h2>
+      </div>
+      <p>First-year Computer Science student in Dublin. I started the data project in early 2026 because Irish public data is technically free but mostly buried in 250MB zipped tab-separated files behind ASP.NET form buttons. Government websites have not heard of APIs.</p>
+      <p>The pipeline is fully automated. A GitHub Actions cron scrapes each source on schedule, pushes new versions to Kaggle and Hugging Face, and the analysis notebooks rerun against the fresh data the day after. Around 100,000 Reddit views between the three datasets so far.</p>
+      <p>Source code for the dataset pipeline is on <a href="https://github.com/FionnHughes/irish-open-datasets" target="_blank" rel="noopener">GitHub</a>. The other projects will land in their own repos as they're ready.</p>
+    </section>
+
+    <section class="commissions" id="commissions">
+      <div class="section-head">
+        <h2>Commissions</h2>
+      </div>
+      <p>Available for Irish or EU public-data scraping work. If you've stared at a government website thinking "this should be in a spreadsheet by now," I can probably help. Pricing starts at €200 depending on complexity.</p>
+      <p>Email <a href="mailto:fionn.hughes1@gmail.com">fionn.hughes1@gmail.com</a>.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Built with HTML and a bit of CSS. I'm staying away from JavaScript for now. <a href="https://github.com/FionnHughes/fionnhughes.github.io" target="_blank" rel="noopener">Source on GitHub</a>.</p>
+  </footer>
+
+</body>
+</html>
